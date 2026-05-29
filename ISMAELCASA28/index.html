@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Libro Para Ti 💙</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+<!-- BOTON MUSICA -->
+
+<button class="music-btn"
+onclick="document.getElementById('musica').play()">
+
+🎵 Nuestro Tema 💙
+
+</button>
+
+<audio id="musica" loop>
+
+    <source src="MUSICA.mp3"
+    type="audio/mp3">
+
+</audio>
+
+<!-- STITCH IZQUIERDA -->
+
+<div class="side left-side">
+
+    <img src="STITCH 1.png">
+
+</div>
+
+<!-- STITCH DERECHA -->
+
+<div class="side right-side">
+
+    <img src="STITCH 3.png">
+
+</div>
+
+<!-- LIBRO -->
+
+<div class="book">
+
+    <!-- PAGINA 1 -->
+
+    <div class="page"
+    style="z-index:6;">
+
+        <h1>💙 Hola 💙</h1>
+
+        <img class="photo"
+        src="STITCH 5.JPG">
+
+        <p>
+
+            Quise hacerte algo diferente...
+
+            <br><br>
+
+            Un pequeño libro solo para ti 💙
+
+        </p>
+
+        <div class="buttons">
+
+            <button onclick="nextPage()">
+
+                Siguiente ➜
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGINA 2 -->
+
+    <div class="page"
+    style="z-index:5;">
+
+        <h1>Llegaste ✨</h1>
+
+        <img class="photo"
+        src="STITCH 6.png">
+
+        <p>
+
+            Poco a poco te volviste alguien
+            importante para mí.
+
+            <br><br>
+
+            Hablar contigo hace mis días
+            mucho mejores 💙
+
+        </p>
+
+        <div class="buttons">
+
+            <button onclick="prevPage()">
+
+                ⬅ Atrás
+
+            </button>
+
+            <button onclick="nextPage()">
+
+                Siguiente ➜
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGINA 3 -->
+
+    <div class="page"
+    style="z-index:4;">
+
+        <h1>Me Gustas 💫</h1>
+
+        <img class="photo"
+        src="STITVCH 7.png">
+
+        <p>
+
+            Tu forma de ser,
+            tu sonrisa,
+            tu manera de hablar...
+
+            <br><br>
+
+            Todo eso hace que me gustes muchísimo 💙
+
+        </p>
+
+        <div class="buttons">
+
+            <button onclick="prevPage()">
+
+                ⬅ Atrás
+
+            </button>
+
+            <button onclick="nextPage()">
+
+                Siguiente ➜
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGINA 4 -->
+
+    <div class="page"
+    style="z-index:3;">
+
+        <h1>Contigo 💙</h1>
+
+        <img class="photo"
+        src="STITCH 8.png">
+
+        <p>
+
+            Me gustaría crear muchos recuerdos contigo.
+
+            <br><br>
+
+            Reírnos,
+            salir,
+            hablar horas...
+            y compartir momentos bonitos ✨
+
+        </p>
+
+        <div class="buttons">
+
+            <button onclick="prevPage()">
+
+                ⬅ Atrás
+
+            </button>
+
+            <button onclick="nextPage()">
+
+                Siguiente ➜
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGINA 5 -->
+
+    <div class="page"
+    style="z-index:2;">
+
+        <h1>Así Que... 🥺</h1>
+
+        <p>
+
+            Hay algo que quiero preguntarte
+            desde hace tiempo...
+
+        </p>
+
+        <div class="buttons">
+
+            <button onclick="prevPage()">
+
+                ⬅ Atrás
+
+            </button>
+
+            <button onclick="nextPage()">
+
+                Última Página 💌
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGINA FINAL -->
+
+    <div class="page"
+    style="z-index:1;">
+
+        <h1>💙</h1>
+
+        <img class="photo"
+        src="STITCH 9.png">
+
+        <div class="final">
+
+            ¿Quieres ser mi enamorada? 💙
+
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="
+            alert('Sabía que dirías que sí 💙')
+            ">
+
+                Sí 💖
+
+            </button>
+
+            <button id="noBtn">
+
+                No 😿
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="java.js"></script>
+
+</body>
+
+</html>
